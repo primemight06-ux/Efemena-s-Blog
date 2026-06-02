@@ -3,12 +3,39 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Personal Blog</title>
+    <title>Kaiser's Space | Med & Tech</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #121212;
+            color: #e0e0e0;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 30px 20px;
+            line-height: 1.6;
+        }
+        header { text-align: center; margin-bottom: 40px; }
+        h1 { color: #ffffff; letter-spacing: -1px; }
+        h2, h3 { color: #f5f5f5; }
+        p.subtitle { color: #a0a0a0; font-size: 1.1rem; }
+        a { color: #64ffda; text-decoration: none; transition: color 0.2s ease; }
+        a:hover { color: #52e0c4; text-decoration: underline; }
+        nav { display: flex; justify-content: center; gap: 25px; margin-bottom: 40px; font-weight: 500; }
+        article { 
+            background: #1e1e1e; 
+            padding: 25px; 
+            border-radius: 12px; 
+            margin-bottom: 25px;
+            border: 1px solid #2a2a2a;
+        }
+        hr { border: 0; height: 1px; background: #333; margin: 30px 0; }
+        .meta-text { color: #888; font-size: 0.9rem; font-style: italic; }
+    </style>
 </head>
 <body>
     <header>
-        <h1>Kingsley's Blog</h1>
-        <p>Medical Student</p>
+        <h1>Kaiser's Journal</h1>
+        <p class="subtitle">300L MBBS • Developer</p>
         <hr>
     </header>
     <nav>
@@ -19,36 +46,42 @@
 
     <main>
         <section id="home">
-            <h2>Latest Posts</h2>
+            <h2>Latest Thoughts</h2>
             
             <article>
-                <h3>My First Blog Post</h3>
-                <p><em>Published on June 1, 2026</em></p>
-                <p>This is where I'll share my thoughts and experiences as a medicine student. Stay tuned for more updates!</p>
-                <a href="#">Read More</a>
+                <h3>Building "The Iron Clock" to Survive 300 Level</h3>
+                <p class="meta-text">Published on June 2, 2026</p>
+                <p>Juggling Anatomy, Physiology, and Biochemistry isn't exactly easy. Instead of relying on random timers, I finally built my own discipline app using React. It tracks my study streaks and forces me to stay locked in. Here's how I put the UI together...</p>
+                <a href="#">Read More &rarr;</a>
             </article>
 
             <article>
-                <h3>Study Tips for Medical School</h3>
-                <p><em>Published on June 1, 2026</em></p>
-                <p>Sharing some helpful strategies that have worked for me during my medical studies...</p>
-                <a href="#">Read More</a>
+                <h3>Clean Bulking & High-Protein on a Student Schedule</h3>
+                <p class="meta-text">Published on May 28, 2026</p>
+                <p>Staying in a caloric surplus while running between lectures and studying is a logistical nightmare. Today I'm breaking down my current bodyweight split and exactly how I manage my macros to keep the muscle gain consistent.</p>
+                <a href="#">Read More &rarr;</a>
             </article>
         </section>
 
         <section id="about">
-            <h2>About Me</h2>
-            <p>Hi! I'm Kingsley, a medicine student passionate about healthcare and sharing knowledge. This blog is my space to document my journey and connect with others.</p>
+            <hr>
+            <h2>Who Am I?</h2>
+            <p>Hey, I'm Kaiser. I'm a medical student currently navigating 300 level in Port Harcourt. When my head isn't completely buried in medical textbooks, I'm usually lifting weights, writing code, reading up on Stoic philosophy, or listening to atmospheric music like The Weeknd on repeat. This blog is just a raw space to document my journey and showcase the tools I build along the way.</p>
         </section>
 
         <section id="contact">
+            <hr>
             <h2>Get In Touch</h2>
-            <p>Phone: +234 903 710 6205</p>
+            <p>If you want to talk medicine, development, or productivity tools, feel free to reach out.</p>
+            <p>Location: Port Harcourt, Nigeria</p>
+            <p>Phone: +234 906 928 5549</p>
+            <p>Email: <a href="mailto:allmight9277@gmail.com">allmight9277@gmail.com</a></p>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2026 Kingsley's Blog. All rights reserved.</p>
+        <hr>
+        <p style="text-align: center; color: #666; font-size: 0.9rem;">&copy; 2026 Kaiser. All rights reserved.</p>
     </footer>
 </body>
 </html>
