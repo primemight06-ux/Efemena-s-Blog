@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KAISERPRIMZHAL | Home</title>
+    <style>
+        nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+        nav ul li {
+            margin: 0 15px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+        section {
+            padding: 20px;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+        }
+        footer a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+        /* Custom Gallery Grid CSS Layout */
+        .gallery-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .gallery-item {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            overflow: hidden;
+            background: #fff;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+        }
+        .gallery-caption {
+            padding: 10px;
+            font-size: 14px;
+            text-align: center;
+            color: #555;
+            background: #f9f9f9;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./pages/About.html">About</a></li>
+                <li><a href="./pages/contact.html">Contact</a></li>
+                <li><a href="./pages/payment.html">Payment</a></li>
+                <li><a href="./pages/service.html">Services</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section>
+        <div>
+            <h1>Welcome to KAISERPRIMZHAL</h1>
+            <p>Empowering your digital journey with clean code, modern design, and impactful branding solutions.</p>
+        </div>
+    </section>
+
+    <!-- Assembled Gallery Grid Section -->
+    <section>
+        <h2>Our Digital Work Showcase</h2>
+        <p>Take a look at our training facilities, computer class environments, and interactive learning media setups:</p>
+        
+        <div class="gallery-container">
+            <!-- Image 1: 504191.webp mapped to your actual file Student_1_hhux1k-2_l2ctb8.webp -->
+            <div class="gallery-item">
+                <img src="./images/Student_1_hhux1k-2_l2ctb8.webp" alt="Collaborative Tech Training Session">
+                <div class="gallery-caption">Interactive Lab Mentorship</div>
+            </div>
+
+            <!-- Image 2: 504192.jpg mapped to your actual file images (3).jpeg -->
+            <div class="gallery-item">
+                <img src="./images/images (3).jpeg" alt="Modern Corporate Computer Training Room">
+                <div class="gallery-caption">Advanced Workstation Infrastructure</div>
+            </div>
+
+            <!-- Image 3: 504195.jpg mapped to your actual file images (4).jpeg -->
+            <div class="gallery-item">
+                <img src="./images/images (4).jpeg" alt="E-Learning Layout Vector Illustration">
+                <div class="gallery-caption">Digital Learning Ecosystem</div>
+            </div>
+
+            <!-- Image 4: 504194.jpg mapped to your actual file images (5).jpeg -->
+            <div class="gallery-item">
+                <img src="./images/images (5).jpeg" alt="Weekend Computer Classes Advertisement Banner">
+                <div class="gallery-caption">Weekend ICT & Tech Class Programs</div>
+            </div>
+
+            <!-- Image 5: 504193.jpg mapped to your actual file images (6).jpeg -->
+            <div class="gallery-item">
+                <img src="./images/images (6).jpeg" alt="Professional Workstation Desktop Lineup">
+                <div class="gallery-caption">High-Performance IT Lab Environment</div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div>
+            <h2>Our Core Services</h2>
+            <img src="./images/newwget.jpeg" alt="Our Services" width="200" height="200">
+            <p>We offer a wide range of services to meet your needs. Whether you're looking for web development, digital marketing, or graphic design, we have you covered.</p>
+            <button>Learn More</button>
+        </div>
+    </section>
+
+    <section>
+        <div class="contact">
+            <h2>Contact Us</h2>
+            <p>Have questions or want to learn more about our services? Reach out to us directly!</p>
+            <p><strong>Email:</strong> allmight9277@gmail.com | <strong>Phone:</strong> 09069285549</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>All rights reserved &copy; KAISERPRIMZHAL</p>
+        <p>Explore our code on <a href="https://github.com/allmight9277" target="_blank">GitHub</a></p>
+    </footer>
+</body>
+</html>
